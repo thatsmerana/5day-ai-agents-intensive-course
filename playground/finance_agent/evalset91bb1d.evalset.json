@@ -1,0 +1,193 @@
+{
+  "eval_set_id": "evalset91bb1d",
+  "name": "evalset91bb1d",
+  "eval_cases": [
+    {
+      "eval_id": "case7538e1",
+      "conversation": [
+        {
+          "invocation_id": "e-95242074-b502-4d94-95c6-09ed682162fb",
+          "user_content": {
+            "parts": [
+              {
+                "text": "nyt stock analysis"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "The search results for \"NYT\" indicate that \"The New York Times Company\" has the symbol \"NYT\".\n\nWould you like me to get the quote, company information, or analyst recommendations for NYT?"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "finance_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-c7906c22-250d-4ce7-b0fe-3984a9e792ab",
+                        "args": {
+                          "query": "NYT"
+                        },
+                        "name": "search_symbols"
+                      }
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "finance_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-c7906c22-250d-4ce7-b0fe-3984a9e792ab",
+                        "name": "search_symbols",
+                        "response": {
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "{\n  \"explains\": [],\n  \"count\": 11,\n  \"quotes\": [\n    {\n      \"exchange\": \"NYQ\",\n      \"shortname\": \"New York Times Company (The)\",\n      \"quoteType\": \"EQUITY\",\n      \"symbol\": \"NYT\",\n      \"index\": \"quotes\",\n      \"score\": 10005000,\n      \"typeDisp\": \"Equity\",\n      \"longname\": \"The New York Times Company\",\n      \"exchDisp\": \"NYSE\",\n      \"sector\": \"Communication Services\",\n      \"sectorDisp\": \"Communication Services\",\n      \"industry\": \"Publishing\",\n      \"industryDisp\": \"Publishing\",\n      \"dispSecIndFlag\": true,\n      \"isYahooFinance\": true\n    },\n    {\n      \"exchange\": \"SET\",\n      \"shortname\": \"NYT_NAMYONG TERMINAL\",\n      \"quoteType\": \"EQUITY\",\n      \"symbol\": \"NYT.BK\",\n      \"index\": \"quotes\",\n      \"score\": 20001,\n      \"typeDisp\": \"Equity\",\n      \"longname\": \"Namyong Terminal Public Company Limited\",\n      \"exchDisp\": \"SET\",\n      \"sector\": \"Industrials\",\n      \"sectorDisp\": \"Industrials\",\n      \"industry\": \"Marine Shipping\",\n      \"industryDisp\": \"Marine Shipping\",\n      \"isYahooFinance\": true\n    },\n    {\n      \"exchange\": \"SET\",\n      \"shortname\": \"NYT_NAMYONG TERMINAL\",\n      \"quoteType\": \"EQUITY\",\n      \"symbol\": \"NYT-R.BK\",\n      \"index\": \"quotes\",\n      \"score\": 20001,\n      \"typeDisp\": \"Equity\",\n      \"longname\": \"Namyong Terminal Public Company Limited\",\n      \"exchDisp\": \"SET\",\n      \"sector\": \"Industrials\",\n      \"sectorDisp\": \"Industrials\",\n      \"industry\": \"Marine Shipping\",\n      \"industryDisp\": \"Marine Shipping\",\n      \"isYahooFinance\": true\n    },\n    {\n      \"exchange\": \"FRA\",\n      \"shortname\": \"NEW YORK TIMES CO.            R\",\n      \"quoteType\": \"EQUITY\",\n      \"symbol\": \"NYT.F\",\n      \"index\": \"quotes\",\n      \"score\": 20001,\n      \"typeDisp\": \"Equity\",\n      \"longname\": \"The New York Times Company\",\n      \"exchDisp\": \"Frankfurt\",\n      \"sector\": \"Communication Services\",\n      \"sectorDisp\": \"Communication Services\",\n      \"industry\": \"Publishing\",\n      \"industryDisp\": \"Publishing\",\n      \"isYahooFinance\": true\n    },\n    {\n      \"exchange\": \"STU\",\n      \"shortname\": \"New York Times Co.\",\n      \"quoteType\": \"EQUITY\",\n      \"symbol\": \"NYT.SG\",\n      \"index\": \"quotes\",\n      \"score\": 20001,\n      \"typeDisp\": \"Equity\",\n      \"longname\": \"New York Times Co\",\n      \"exchDisp\": \"Stuttgart\",\n      \"sector\": \"Communication Services\",\n      \"sectorDisp\": \"Communication Services\",\n      \"industry\": \"Publishing\",\n      \"industryDisp\": \"Publishing\",\n      \"isYahooFinance\": true\n    },\n    {\n      \"index\": \"b8aa69408d6248bb99f6e94105713d3d\",\n      \"name\": \"Nytch, Inc.\",\n      \"permalink\": \"nytch-inc\",\n      \"isYahooFinance\": false\n    },\n    {\n      \"index\": \"0153556d236f47adbffd41efd5dce43f\",\n      \"name\": \"Nytilus\",\n      \"permalink\": \"nytilus\",\n      \"isYahooFinance\": false\n    }\n  ],\n  \"news\": [\n    {\n      \"uuid\": \"97312bb1-7440-384a-9002-65fc39825c59\",\n      \"title\": \"Is NYT’s Digital Subscription Pivot Reshaping The New York Times (NYT) Investment Narrative?\",\n      \"publisher\": \"Simply Wall St.\",\n      \"link\": \"https://finance.yahoo.com/news/nyt-digital-subscription-pivot-reshaping-130931393.html\",\n      \"providerPublishTime\": \"2026-01-29T13:09:31.000Z\",\n      \"type\": \"STORY\",\n      \"thumbnail\": {\n        \"resolutions\": [\n          {\n            \"url\": \"https://s.yimg.com/uu/api/res/1.2/pf0EMe6xPTl3mfT3rrcvzw--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/46d63f861174685d9a6bcebf459c180a\",\n            \"width\": 1194,\n            \"height\": 432,\n            \"tag\": \"original\"\n          },\n          {\n            \"url\": \"https://s.yimg.com/uu/api/res/1.2/mmAJSIdHP4sVAYghsISQwA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/46d63f861174685d9a6bcebf459c180a\",\n            \"width\": 140,\n            \"height\": 140,\n            \"tag\": \"140x140\"\n          }\n        ]\n      },\n      \"relatedTickers\": [\n        \"NYT\"\n      ]\n    },\n    {\n      \"uuid\": \"0d994ba6-e27d-39fb-9e7f-4dd1a16d46cb\",\n      \"title\": \"Is It Too Late To Consider New York Times (NYT) After 110% Three Year Rally?\",\n      \"publisher\": \"Simply Wall St.\",\n      \"link\": \"https://finance.yahoo.com/news/too-consider-york-times-nyt-021918986.html\",\n      \"providerPublishTime\": \"2026-01-29T02:19:18.000Z\",\n      \"type\": \"STORY\",\n      \"thumbnail\": {\n        \"resolutions\": [\n          {\n            \"url\": \"https://s.yimg.com/uu/api/res/1.2/pf0EMe6xPTl3mfT3rrcvzw--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/46d63f861174685d9a6bcebf459c180a\",\n            \"width\": 1194,\n            \"height\": 432,\n            \"tag\": \"original\"\n          },\n          {\n            \"url\": \"https://s.yimg.com/uu/api/res/1.2/mmAJSIdHP4sVAYghsISQwA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/46d63f861174685d9a6bcebf459c180a\",\n            \"width\": 140,\n            \"height\": 140,\n            \"tag\": \"140x140\"\n          }\n        ]\n      },\n      \"relatedTickers\": [\n        \"NYT\"\n      ]\n    },\n    {\n      \"uuid\": \"6256ab46-394d-39c0-bd8a-b40bdbb1b11d\",\n      \"title\": \"Are Consumer Staples Stocks Lagging  The New York Times Company (NYT) This Year?\",\n      \"publisher\": \"Zacks\",\n      \"link\": \"https://finance.yahoo.com/news/consumer-staples-stocks-lagging-york-144002016.html\",\n      \"providerPublishTime\": \"2026-01-28T14:40:02.000Z\",\n      \"type\": \"STORY\",\n      \"thumbnail\": {\n        \"resolutions\": [\n          {\n            \"url\": \"https://s.yimg.com/uu/api/res/1.2/Fj4TPQveJWuth16WIsEVAw--~B/aD01OTQ7dz05MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/46ebfcbff417ac1bbde85ad33fa0d4be\",\n            \"width\": 900,\n            \"height\": 594,\n            \"tag\": \"original\"\n          },\n          {\n            \"url\": \"https://s.yimg.com/uu/api/res/1.2/UfNPsRi0m54aItY_qLFDbg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/46ebfcbff417ac1bbde85ad33fa0d4be\",\n            \"width\": 140,\n            \"height\": 140,\n            \"tag\": \"140x140\"\n          }\n        ]\n      },\n      \"relatedTickers\": [\n        \"NYT\"\n      ]\n    },\n    {\n      \"uuid\": \"d97043e2-e7b7-39dc-8265-224f0547e820\",\n      \"title\": \"Sergey Brin Backs New California Political Effort as Threat of Wealth Tax Looms\",\n      \"publisher\": \"The Wall Street Journal\",\n      \"link\": \"https://finance.yahoo.com/m/d97043e2-e7b7-39dc-8265-224f0547e820/sergey-brin-backs-new.html\",\n      \"providerPublishTime\": \"2026-01-29T03:15:00.000Z\",\n      \"type\": \"STORY\",\n      \"thumbnail\": {\n        \"resolutions\": [\n          {\n            \"url\": \"https://s.yimg.com/uu/api/res/1.2/_.DTMXYN7QelpiWKS7ZLnQ--~B/aD02NDA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/wsj.com/4043d3be0230efe9ea223a722060d8a2\",\n            \"width\": 1280,\n            \"height\": 640,\n            \"tag\": \"original\"\n          },\n          {\n            \"url\": \"https://s.yimg.com/uu/api/res/1.2/ejXphZz3_uWENFbWlQtjdA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/wsj.com/4043d3be0230efe9ea223a722060d8a2\",\n            \"width\": 140,\n            \"height\": 140,\n            \"tag\": \"140x140\"\n          }\n        ]\n      }\n    }\n  ],\n  \"nav\": [],\n  \"lists\": [],\n  \"researchReports\": [],\n  \"screenerFieldResults\": [],\n  \"totalTime\": 62,\n  \"timeTakenForQuotes\": 434,\n  \"timeTakenForNews\": 600,\n  \"timeTakenForAlgowatchlist\": 400,\n  \"timeTakenForPredefinedScreener\": 400,\n  \"timeTakenForCrunchbase\": 400,\n  \"timeTakenForNav\": 400,\n  \"timeTakenForResearchReports\": 0,\n  \"timeTakenForScreenerField\": 0,\n  \"timeTakenForCulturalAssets\": 0,\n  \"timeTakenForSearchLists\": 0\n}"
+                            }
+                          ],
+                          "isError": false
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1769715880.431841
+        },
+        {
+          "invocation_id": "e-caf999a2-4956-4fc4-8f48-492ff810aae0",
+          "user_content": {
+            "parts": [
+              {
+                "text": "yes"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "The New York Times Company (NYT) is currently trading at $72.82, with a day high of $72.97 and a day low of $72.31. The trading volume is 990,036.\n\nThe company is headquartered in New York, NY, and its website is www.nytco.com. The New York Times Company operates in the Publishing industry, within the Communication Services sector. It has 5900 full-time employees.\n\nThe company's CEO is Meredith A. Kopit Levien, and Arthur Gregg Sulzberger is the Chairman of the Board & Publisher.\n\nFor the past year, the stock has ranged from a low of $44.83 to a high of $73.66. The market cap is $11.86 billion.\n\nAnalyst recommendations suggest that NYT is a buy, with a mean recommendation score of 1.77. There are 8 analysts covering the stock."
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "finance_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-08c28215-193f-4164-99a6-98eb3c26544f",
+                        "args": {
+                          "symbol": "NYT"
+                        },
+                        "name": "get_quote"
+                      }
+                    },
+                    {
+                      "function_call": {
+                        "id": "adk-0639f897-8a6e-478b-a4c6-d684313fb854",
+                        "args": {
+                          "symbol": "NYT"
+                        },
+                        "name": "get_company_info"
+                      }
+                    },
+                    {
+                      "function_call": {
+                        "id": "adk-51a04b70-8144-4e56-b3b9-aae3528f7a8d",
+                        "args": {
+                          "symbol": "NYT"
+                        },
+                        "name": "get_recommendations"
+                      }
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "finance_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-08c28215-193f-4164-99a6-98eb3c26544f",
+                        "name": "get_quote",
+                        "response": {
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "{\n  \"language\": \"en-US\",\n  \"region\": \"US\",\n  \"quoteType\": \"EQUITY\",\n  \"typeDisp\": \"Equity\",\n  \"quoteSourceName\": \"Nasdaq Real Time Price\",\n  \"triggerable\": true,\n  \"customPriceAlertConfidence\": \"HIGH\",\n  \"currency\": \"USD\",\n  \"hasPrePostMarketData\": true,\n  \"firstTradeDateMilliseconds\": \"1973-05-03T13:30:00.000Z\",\n  \"priceHint\": 2,\n  \"regularMarketChange\": 0.25,\n  \"regularMarketDayHigh\": 72.97,\n  \"regularMarketDayRange\": {\n    \"low\": 72.31,\n    \"high\": 72.97\n  },\n  \"regularMarketDayLow\": 72.31,\n  \"regularMarketVolume\": 990036,\n  \"regularMarketPreviousClose\": 72.57,\n  \"bid\": 72.87,\n  \"ask\": 72.91,\n  \"bidSize\": 500,\n  \"askSize\": 300,\n  \"fullExchangeName\": \"NYSE\",\n  \"financialCurrency\": \"USD\",\n  \"regularMarketOpen\": 72.61,\n  \"averageDailyVolume3Month\": 1791452,\n  \"averageDailyVolume10Day\": 1249140,\n  \"fiftyTwoWeekLowChange\": 27.989998,\n  \"fiftyTwoWeekLowChangePercent\": 0.6243586,\n  \"marketState\": \"REGULAR\",\n  \"shortName\": \"New York Times Company (The)\",\n  \"longName\": \"The New York Times Company\",\n  \"regularMarketChangePercent\": 0.34449497,\n  \"regularMarketPrice\": 72.82,\n  \"corporateActions\": [],\n  \"regularMarketTime\": \"2026-01-29T19:43:53.000Z\",\n  \"exchange\": \"NYQ\",\n  \"messageBoardId\": \"finmb_291619\",\n  \"exchangeTimezoneName\": \"America/New_York\",\n  \"exchangeTimezoneShortName\": \"EST\",\n  \"gmtOffSetMilliseconds\": -18000000,\n  \"market\": \"us_market\",\n  \"esgPopulated\": false,\n  \"earningsTimestamp\": \"2026-02-04T13:30:00.000Z\",\n  \"earningsTimestampStart\": \"2026-02-04T13:30:00.000Z\",\n  \"earningsTimestampEnd\": \"2026-02-04T13:30:00.000Z\",\n  \"earningsCallTimestampStart\": \"2026-02-04T13:00:00.000Z\",\n  \"earningsCallTimestampEnd\": \"2026-02-04T13:00:00.000Z\",\n  \"isEarningsDateEstimate\": false,\n  \"trailingAnnualDividendRate\": 0.67,\n  \"trailingPE\": 35.69608,\n  \"dividendRate\": 0.72,\n  \"trailingAnnualDividendYield\": 0.009232465,\n  \"dividendYield\": 0.99,\n  \"epsTrailingTwelveMonths\": 2.04,\n  \"epsForward\": 2.63202,\n  \"epsCurrentYear\": 2.37774,\n  \"priceEpsCurrentYear\": 30.625721,\n  \"sharesOutstanding\": 161568285,\n  \"bookValue\": 12.181,\n  \"fiftyDayAverage\": 68.3214,\n  \"fiftyDayAverageChange\": 4.498596,\n  \"fiftyDayAverageChangePercent\": 0.06584461,\n  \"twoHundredDayAverage\": 59.01965,\n  \"twoHundredDayAverageChange\": 13.80035,\n  \"twoHundredDayAverageChangePercent\": 0.23382637,\n  \"marketCap\": 11856465920,\n  \"forwardPE\": 27.666964,\n  \"priceToBook\": 5.978163,\n  \"sourceInterval\": 15,\n  \"exchangeDataDelayedBy\": 0,\n  \"averageAnalystRating\": \"1.8 - Buy\",\n  \"tradeable\": false,\n  \"cryptoTradeable\": false,\n  \"fiftyTwoWeekRange\": {\n    \"low\": 44.83,\n    \"high\": 73.66\n  },\n  \"fiftyTwoWeekHighChange\": -0.84000397,\n  \"fiftyTwoWeekHighChangePercent\": -0.0114038,\n  \"fiftyTwoWeekLow\": 44.83,\n  \"fiftyTwoWeekHigh\": 73.66,\n  \"fiftyTwoWeekChangePercent\": 34.2149,\n  \"dividendDate\": \"2026-01-16T00:00:00.000Z\",\n  \"symbol\": \"NYT\"\n}"
+                            }
+                          ],
+                          "isError": false
+                        }
+                      }
+                    },
+                    {
+                      "function_response": {
+                        "id": "adk-0639f897-8a6e-478b-a4c6-d684313fb854",
+                        "name": "get_company_info",
+                        "response": {
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "{\n  \"quote\": {\n    \"summaryDetail\": {\n      \"maxAge\": 1,\n      \"priceHint\": 2,\n      \"previousClose\": 72.57,\n      \"open\": 72.61,\n      \"dayLow\": 72.31,\n      \"dayHigh\": 72.97,\n      \"regularMarketPreviousClose\": 72.57,\n      \"regularMarketOpen\": 72.61,\n      \"regularMarketDayLow\": 72.31,\n      \"regularMarketDayHigh\": 72.97,\n      \"dividendRate\": 0.72,\n      \"dividendYield\": 0.0099,\n      \"exDividendDate\": \"2026-01-06T00:00:00.000Z\",\n      \"payoutRatio\": 0.3039,\n      \"fiveYearAvgDividendYield\": 0.88,\n      \"beta\": 1.113,\n      \"trailingPE\": 35.69608,\n      \"forwardPE\": 27.666964,\n      \"volume\": 990036,\n      \"regularMarketVolume\": 990036,\n      \"averageVolume\": 1791452,\n      \"averageVolume10days\": 1249140,\n      \"averageDailyVolume10Day\": 1249140,\n      \"bid\": 72.87,\n      \"ask\": 72.91,\n      \"bidSize\": 50000,\n      \"askSize\": 30000,\n      \"marketCap\": 11856465920,\n      \"fiftyTwoWeekLow\": 44.83,\n      \"fiftyTwoWeekHigh\": 73.66,\n      \"allTimeHigh\": 73.66,\n      \"allTimeLow\": 0.572917,\n      \"priceToSalesTrailing12Months\": 4.3557396,\n      \"fiftyDayAverage\": 68.3214,\n      \"twoHundredDayAverage\": 59.01965,\n      \"trailingAnnualDividendRate\": 0.67,\n      \"trailingAnnualDividendYield\": 0.009232465,\n      \"currency\": \"USD\",\n      \"fromCurrency\": null,\n      \"toCurrency\": null,\n      \"lastMarket\": null,\n      \"coinMarketCapLink\": null,\n      \"algorithm\": null,\n      \"tradeable\": false\n    },\n    \"defaultKeyStatistics\": {\n      \"maxAge\": 1,\n      \"priceHint\": 2,\n      \"enterpriseValue\": 11164315648,\n      \"forwardPE\": 27.666964,\n      \"profitMargins\": 0.12412,\n      \"floatShares\": 150921262,\n      \"sharesOutstanding\": 161568285,\n      \"sharesShort\": 7510858,\n      \"sharesShortPriorMonth\": \"1970-04-02T19:44:58.000Z\",\n      \"sharesShortPreviousMonthDate\": \"2025-12-15T00:00:00.000Z\",\n      \"dateShortInterest\": \"2026-01-15T00:00:00.000Z\",\n      \"sharesPercentSharesOut\": 0.0463,\n      \"heldPercentInsiders\": 0.01578,\n      \"heldPercentInstitutions\": 0.99153,\n      \"shortRatio\": 4.47,\n      \"shortPercentOfFloat\": 0.0497,\n      \"beta\": 1.113,\n      \"impliedSharesOutstanding\": 162818823,\n      \"category\": null,\n      \"bookValue\": 12.181,\n      \"priceToBook\": 5.978163,\n      \"fundFamily\": null,\n      \"legalType\": null,\n      \"lastFiscalYearEnd\": \"2024-12-31T00:00:00.000Z\",\n      \"nextFiscalYearEnd\": \"2025-12-31T00:00:00.000Z\",\n      \"mostRecentQuarter\": \"2025-09-30T00:00:00.000Z\",\n      \"earningsQuarterlyGrowth\": 0.273,\n      \"netIncomeToCommon\": 337868000,\n      \"trailingEps\": 2.04,\n      \"forwardEps\": 2.63202,\n      \"lastSplitFactor\": \"2:1\",\n      \"lastSplitDate\": 899337600,\n      \"enterpriseToRevenue\": 4.101,\n      \"enterpriseToEbitda\": 22.352,\n      \"52WeekChange\": 0.34214902,\n      \"SandP52WeekChange\": 0.1493715,\n      \"lastDividendValue\": 0.18,\n      \"lastDividendDate\": \"2026-01-06T00:00:00.000Z\",\n      \"latestShareClass\": null,\n      \"leadInvestor\": null\n    },\n    \"financialData\": {\n      \"maxAge\": 86400,\n      \"currentPrice\": 72.82,\n      \"targetHighPrice\": 81,\n      \"targetLowPrice\": 57,\n      \"targetMeanPrice\": 68.75,\n      \"targetMedianPrice\": 69.5,\n      \"recommendationMean\": 1.77778,\n      \"recommendationKey\": \"buy\",\n      \"numberOfAnalystOpinions\": 8,\n      \"totalCash\": 617352000,\n      \"totalCashPerShare\": 3.803,\n      \"ebitda\": 499479008,\n      \"totalDebt\": 0,\n      \"quickRatio\": 1.335,\n      \"currentRatio\": 1.524,\n      \"totalRevenue\": 2722032896,\n      \"revenuePerShare\": 16.642,\n      \"returnOnAssets\": 0.093219995,\n      \"returnOnEquity\": 0.17633,\n      \"grossProfits\": 1361507968,\n      \"freeCashflow\": 400044256,\n      \"operatingCashflow\": 572030016,\n      \"earningsGrowth\": 0.282,\n      \"revenueGrowth\": 0.096,\n      \"grossMargins\": 0.50018,\n      \"ebitdaMargins\": 0.18349001,\n      \"operatingMargins\": 0.14945,\n      \"profitMargins\": 0.12412,\n      \"financialCurrency\": \"USD\"\n    }\n  },\n  \"profile\": {\n    \"assetProfile\": {\n      \"address1\": \"620 Eighth Avenue\",\n      \"city\": \"New York\",\n      \"state\": \"NY\",\n      \"zip\": \"10018\",\n      \"country\": \"United States\",\n      \"phone\": \"212 556 1234\",\n      \"website\": \"https://www.nytco.com\",\n      \"industry\": \"Publishing\",\n      \"industryKey\": \"publishing\",\n      \"industryDisp\": \"Publishing\",\n      \"sector\": \"Communication Services\",\n      \"sectorKey\": \"communication-services\",\n      \"sectorDisp\": \"Communication Services\",\n      \"longBusinessSummary\": \"The New York Times Company, together with its subsidiaries, creates, collects, and distributes news and information worldwide. The company operates through two segments, The New York Times Group and The Athletic. It offers The New York Times (The Times) through company's mobile application, website, printed newspaper, and associated content, such as podcast. The company offers The Athletic, a sports media product; Cooking, a recipe product; Games, a puzzle games product; and Audio, an audio product. In addition, it offers a portfolio of advertising products and services to advertisers, such as luxury goods, technology, and financial companies, to promote products, services or brands on digital platforms in the form of display ads, audio and video, in print in the form of column-inch ads, and at live events; and Wirecutter, a product review and recommendation product. Further, the company licenses content to digital aggregators in the business, professional, academic and library markets, and third-party digital platforms; articles, graphics, and photographs, including newspapers, magazines, and websites; and for use in television, films, and books, as well as provide rights to reprint articles, and create and sell new digests. Additionally, it engages in commercial printing and distribution for third parties; and operates the NYTimes.com website. The company was founded in 1851 and is headquartered in New York, New York.\",\n      \"fullTimeEmployees\": 5900,\n      \"companyOfficers\": [\n        {\n          \"maxAge\": 1,\n          \"name\": \"Mr. Arthur Gregg Sulzberger\",\n          \"age\": 45,\n          \"title\": \"Chairman of the Board & Publisher\",\n          \"yearBorn\": 1980,\n          \"fiscalYear\": 2024,\n          \"totalPay\": 1645388,\n          \"exercisedValue\": 0,\n          \"unexercisedValue\": 0\n        },\n        {\n          \"maxAge\": 1,\n          \"name\": \"Ms. Meredith A. Kopit Levien\",\n          \"age\": 54,\n          \"title\": \"CEO, President & Director\",\n          \"yearBorn\": 1971,\n          \"fiscalYear\": 2024,\n          \"totalPay\": 2445857,\n          \"exercisedValue\": 0,\n          \"unexercisedValue\": 0\n        },\n        {\n          \"maxAge\": 1,\n          \"name\": \"Mr. William  Bardeen\",\n          \"age\": 49,\n          \"title\": \"Executive VP & Chief Financial Officer\",\n          \"yearBorn\": 1976,\n          \"fiscalYear\": 2024,\n          \"totalPay\": 1052118,\n          \"exercisedValue\": 0,\n          \"unexercisedValue\": 0\n        },\n        {\n          \"maxAge\": 1,\n          \"name\": \"Ms. Diane  Brayton\",\n          \"age\": 56,\n          \"title\": \"Executive VP & Chief Legal Officer\",\n          \"yearBorn\": 1969,\n          \"fiscalYear\": 2024,\n          \"totalPay\": 1206226,\n          \"exercisedValue\": 0,\n          \"unexercisedValue\": 0\n        },\n        {\n          \"maxAge\": 1,\n          \"name\": \"Ms. Jacqueline M. Welch\",\n          \"age\": 55,\n          \"title\": \"Executive VP & Chief Human Resources Officer\",\n          \"yearBorn\": 1970,\n          \"fiscalYear\": 2024,\n          \"totalPay\": 995583,\n          \"exercisedValue\": 0,\n          \"unexercisedValue\": 0\n        },\n        {\n          \"maxAge\": 1,\n          \"name\": \"Ms. Carolyn  Ryan\",\n          \"title\": \"Managing Editor\",\n          \"fiscalYear\": 2024,\n          \"exercisedValue\": 0,\n          \"unexercisedValue\": 0\n        },\n        {\n          \"maxAge\": 1,\n          \"name\": \"Mr. Marc  Lacey\",\n          \"title\": \"Managing Editor\",\n          \"fiscalYear\": 2024,\n          \"exercisedValue\": 0,\n          \"unexercisedValue\": 0\n        },\n        {\n          \"maxAge\": 1,\n          \"name\": \"Mr. R. Anthony Benten\",\n          \"age\": 62,\n          \"title\": \"Senior VP, Treasurer & Chief Accounting Officer\",\n          \"yearBorn\": 1963,\n          \"fiscalYear\": 2024,\n          \"totalPay\": 766192,\n          \"exercisedValue\": 0,\n          \"unexercisedValue\": 0\n        },\n        {\n          \"maxAge\": 1,\n          \"name\": \"Mr. Jason  Sobel\",\n          \"age\": 43,\n          \"title\": \"Chief Technology Officer\",\n          \"yearBorn\": 1982,\n          \"fiscalYear\": 2024,\n          \"exercisedValue\": 0,\n          \"unexercisedValue\": 0\n        },\n        {\n          \"maxAge\": 1,\n          \"name\": \"Mr. Anthony Joseph DiClemente Jr., C.F.A., Jr.\",\n          \"title\": \"Senior Vice President of Investor Relations\",\n          \"fiscalYear\": 2024,\n          \"exercisedValue\": 0,\n          \"unexercisedValue\": 0\n        }\n      ],\n      \"auditRisk\": 3,\n      \"boardRisk\": 8,\n      \"compensationRisk\": 2,\n      \"shareHolderRightsRisk\": 10,\n      \"overallRisk\": 7,\n      \"governanceEpochDate\": \"2026-01-12T00:00:00.000Z\",\n      \"compensationAsOfEpochDate\": \"2024-12-31T00:00:00.000Z\",\n      \"irWebsite\": \"http://www.nytco.com/investors/\",\n      \"executiveTeam\": [],\n      \"maxAge\": 86400\n    }\n  }\n}"
+                            }
+                          ],
+                          "isError": false
+                        }
+                      }
+                    },
+                    {
+                      "function_response": {
+                        "id": "adk-51a04b70-8144-4e56-b3b9-aae3528f7a8d",
+                        "name": "get_recommendations",
+                        "response": {
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "{\n  \"symbol\": \"NYT\",\n  \"recommendedSymbols\": [\n    {\n      \"symbol\": \"TDAY\",\n      \"score\": 0.074901\n    },\n    {\n      \"symbol\": \"SSP\",\n      \"score\": 0.053338\n    },\n    {\n      \"symbol\": \"OMC\",\n      \"score\": 0.05114\n    },\n    {\n      \"symbol\": \"NWSA\",\n      \"score\": 0.049167\n    },\n    {\n      \"symbol\": \"RHI\",\n      \"score\": 0.040488\n    }\n  ]\n}"
+                            }
+                          ],
+                          "isError": false
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1769715889.220501
+        }
+      ],
+      "session_input": {
+        "app_name": "finance_agent",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1769715932.217424
+    }
+  ],
+  "creation_timestamp": 1769715925.8614552
+}
